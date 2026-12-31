@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Cleaning Job Listings</title>
+<meta name="description" content="Browse updated local cleaning job listings and submit your details to be considered.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1f2937;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  header {
+    background: #0f766e;
+    color: #fff;
+    padding: 28px 20px;
+    border-radius: 14px;
+    text-align: center;
+    margin-bottom: 22px;
+  }
+  header h1 { font-size: 1.6rem; margin-bottom: 8px; }
+  header p { font-size: 0.98rem; opacity: 0.95; }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  }
+  .card h2 { font-size: 1.15rem; margin-bottom: 10px; color: #0f766e; }
+  .card p { font-size: 0.96rem; margin-bottom: 10px; }
+  ul { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 6px; font-size: 0.95rem; }
+  .apply-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: #0f766e;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 16px;
+    border-radius: 12px;
+    margin-top: 8px;
+  }
+  .apply-btn:hover { background: #0b5f59; }
+  .note {
+    font-size: 0.82rem;
+    color: #6b7280;
+    text-align: center;
+    margin-top: 14px;
+  }
+  .disclaimer {
+    font-size: 0.8rem;
+    color: #6b7280;
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 18px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Local Cleaning Job Listings</h1>
+    <p>Browse current cleaning opportunities in your area and submit your details to be considered.</p>
+  </header>
+
+  <div class="card">
+    <h2>What You'll Find</h2>
+    <ul>
+      <li>Cleaning roles posted by local employers</li>
+      <li>Part-time and full-time opportunities</li>
+      <li>Simple email submission to express interest</li>
+    </ul>
+    <p>Listings vary by location and availability. Submitting your details does not guarantee a job or an interview.</p>
+  </div>
+
+  <div class="card">
+    <h2>How It Works</h2>
+    <ul>
+      <li>Click the button below</li>
+      <li>Enter your basic details</li>
+      <li>Your information is shared with employers who may contact you</li>
+    </ul>
+    <a id="offer-link" href="https://www.af9m8trk.com/QYB11CM8/S8J12D2X/" class="apply-btn" rel="nofollow sponsored">
+      View Cleaning Opportunities
+    </a>
+    <p class="note">No fees required. Availability may vary.</p>
+  </div>
+
+  <div class="disclaimer">
+    <strong>Disclaimer:</strong> This page is a resource for job seekers. 
+  </div>
+
+</div>
+
+<script>
+  // Optional SubID passthrough:
+  // If your prelander URL is https://yoursite.github.io/?s1=fb_ad1
+  // this script appends &s1=fb_ad1 to your Affmine link automatically.
+  (function() {
+    var baseLink = "https://www.af9m8trk.com/QYB11CM8/S8J12D2X/";
+    var params = new URLSearchParams(window.location.search);
+    var trackParams = ["s1", "s2", "s3", "s4"];
+    var extra = [];
+
+    trackParams.forEach(function(key) {
+      if (params.has(key)) {
+        extra.push(key + "=" + encodeURIComponent(params.get(key)));
+      }
+    });
+
+    if (extra.length > 0) {
+      var separator = baseLink.indexOf("?") === -1 ? "?" : "&";
+      // If your link already ends with a slash, & is safer for Affmine tracking URLs
+      separator = "&";
+      document.getElementById("offer-link").href = baseLink + separator + extra.join("&");
+    }
+  })();
+</script>
+</body>
+</html>
